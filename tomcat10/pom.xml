@@ -12,7 +12,7 @@
     <properties>
         <jdk.version>11</jdk.version>
         <jdk.versionRange>[11,21)</jdk.versionRange>
-        <tomcat.version>10.1.28</tomcat.version>
+        <tomcat.version>10.1.52</tomcat.version>
         <!-- needed for checkstyle/findbugs -->
         <main.basedir>${project.parent.basedir}</main.basedir>
 
