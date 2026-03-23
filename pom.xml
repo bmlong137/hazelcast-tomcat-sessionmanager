@@ -104,6 +104,7 @@
         <module>tomcat85</module>
         <module>tomcat9</module>
         <module>tomcat10</module>
+        <module>tomcat11</module>
     </modules>
 
     <repositories>
