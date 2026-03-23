@@ -23,8 +23,6 @@
     </parent>
 
     <properties>
-        <jdk.version>1.7</jdk.version>
-        <jdk.versionRange>[1.7,12)</jdk.versionRange>
         <tomcat.version>8.0.36</tomcat.version>
         <!-- needed for checkstyle/findbugs -->
         <main.basedir>${project.parent.basedir}</main.basedir>
