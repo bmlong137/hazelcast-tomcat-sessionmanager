@@ -24,8 +24,6 @@
     <artifactId>tomcat-core-jakarta</artifactId>
     <packaging>jar</packaging>
     <properties>
-        <jdk.version>11</jdk.version>
-        <jdk.versionRange>[11,)</jdk.versionRange>
         <tomcat.version>10.1.28</tomcat.version>
 
         <!-- needed for checkstyle/findbugs -->
