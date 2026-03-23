@@ -10,8 +10,6 @@
     </parent>
 
     <properties>
-        <jdk.version>1.8</jdk.version>
-        <jdk.versionRange>[1.8,20)</jdk.versionRange>
         <tomcat.version>9.0.112</tomcat.version>
         <!-- needed for checkstyle/findbugs -->
         <main.basedir>${project.parent.basedir}</main.basedir>
